@@ -2,7 +2,7 @@ https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/45732855574
 
 # Entregable 3 · Banco Siete: del tablero de buena calidad al producto
 
-Equipo 2 · TI3008C · Este documento describe la versión del tablero con la que se entrega. Todo lo que aquí se afirma se puede comprobar en `app.py`, `paleta.py`, `scripts/verificar_contraste.py` y `tests/`.
+Equipo 2 · TI3008C · Este documento describe la versión del tablero con la que se entrega. Todo lo que aquí se afirma se puede comprobar en `app.py`, `estilos.py`, `scripts/verificar_contraste.py` y `tests/`.
 
 ## 1. Gráficas y la pregunta que responde cada una
 
@@ -21,7 +21,7 @@ La pregunta está escrita en la propia app, debajo del título de cada gráfica 
 
 ## 2. Paleta inclusiva y contraste calculado
 
-Los colores viven en `paleta.py`. El script `scripts/verificar_contraste.py` calcula la razón de contraste WCAG (L1+0.05)/(L2+0.05) de cada par y **falla el CI si alguno incumple**: 4.5:1 para texto normal (criterio 1.4.3) y 3:1 para elementos gráficos (1.4.11). La ejecución verde enlazada en la línea 1 es la evidencia. Resultado del último cálculo:
+Los colores viven en `estilos.py`. El script `scripts/verificar_contraste.py` calcula la razón de contraste WCAG (L1+0.05)/(L2+0.05) de cada par y **falla el CI si alguno incumple**: 4.5:1 para texto normal (criterio 1.4.3) y 3:1 para elementos gráficos (1.4.11). La ejecución verde enlazada en la línea 1 es la evidencia. Resultado del último cálculo:
 
 | Par | Primer plano | Fondo | Tipo | Razón | Mínimo | Resultado |
 |---|---|---|---|---|---|---|
