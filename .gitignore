@@ -2,3 +2,7 @@
 secrets.toml
 __pycache__/
 *.pyc
+site/
+site_src/
+mkdocs.yml
+.pytest_cache/
