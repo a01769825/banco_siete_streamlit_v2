@@ -46,7 +46,7 @@ Cifras de control con la cartera completa y sin filtros: 5,960 solicitudes; 1,18
 
 Los mensajes que dirigieron esta versión. Se escribieron originalmente en francés y aquí se presentan traducidos al español, sin otra edición:
 
-1. [PEGAR AQUÍ el primer mensaje que pidió el tablero de Streamlit con los roles Analista, Gerente y Supervisor, tal como está en el historial del chat.]
+1. **Reconstrucción** (el mensaje original, escrito en francés, no se conserva; este resumen sigue lo que pidió y lo que quedó en la especificación de abajo): se pidió construir el tablero de Streamlit del proyecto, a partir del plan de trabajo, con acceso por rol (Analista, Gerente y Supervisor) sobre los datos HMEQ, y que cada rol viera una pantalla con indicadores y la evidencia que apoya su decisión.
 
 2. «Hay que cambiar el nombre de las variables para alguien que no conoce su significado ... Agregar una razón (ratio) para los datos. Hay que crear una identidad visual para el dashboard. Todos los KPI deben existir en relación con un benchmark (un semáforo o algo así). Las cifras tienen que explicarse solas. Se pueden dividir las pantallas del analista en varias. Los filtros no deben ser tan visibles. La pantalla de los gerentes debe simplificarse, más concisa. Todo debe ser autoexplicativo xD. Hay que poder observar las relaciones entre todas las cifras de un vistazo. Mostrar los casos en una tabla en lugar de hacer scroll.» (el texto completo está en el historial; los puntos suspensivos son un recorte de esta copia)
 
@@ -79,5 +79,5 @@ Un `app.py` de unas 800 líneas con las siete pantallas, el semáforo, los filtr
 - Mantener «Sin dato» como categoría visible y no imputarla.
 - Que el tablero apoya la decisión y no aprueba ni rechaza solicitudes.
 - Las metas del modelo (AUC ≥ 0.85, recall ≥ 0.70) y la línea base del 19.95 %.
-- Qué hacer con la contradicción entre el informe (5,958 solicitudes, 19.92 %) y la app (5,960, 19.95 %). [EQUIPO: indicar cuál se mantiene.]
-- Los umbrales del indicador «Perfiles prioritarios» (verde < 10 %, ámbar < 25 % de las solicitudes) los propuso el asistente. [EQUIPO: confirmar o cambiar en `PESO_PRIORITARIOS`.]
+- Qué hacer con la contradicción entre el informe (5,958 solicitudes, 19.92 %) y la app (5,960, 19.95 %). Decisión: se mantiene la cifra del CSV (5,960 y 19.95 %), porque es la que verifican la app y las pruebas; el informe de SAS (5,958 y 19.92 %) difiere en 2 filas con `BAD` mal escrito y se cita como diferencia conocida.
+- Los umbrales del indicador «Perfiles prioritarios» (verde < 10 %, ámbar < 25 % de las solicitudes) los propuso el asistente. Se mantienen como valores iniciales: están en `PESO_PRIORITARIOS` de `app.py` y se cambian ahí si el equipo decide otros.

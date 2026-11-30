@@ -3,7 +3,7 @@
 > Línea 1 del README del repositorio: URL del tablero desplegado (la pone el equipo).
 
 ## Qué cambió en el Entregable 3
-- **Paleta verificada** (`paleta.py`): el contraste WCAG 2.2 AA y la distinción para daltonismo se comprueban en cada push con `scripts/verificar_contraste.py` (GitHub Actions, `.github/workflows/contraste.yml`).
+- **Paleta verificada** (`estilos.py`): el contraste WCAG 2.2 AA y la distinción para daltonismo se comprueban en cada push con `scripts/verificar_contraste.py` (GitHub Actions, `.github/workflows/contraste.yml`).
 - **El nivel nunca se distingue solo por color**: ▲ Prioritario, ◆ Vigilar, ● Normal, ○ Pocos datos.
 - **Cada gráfica declara la pregunta que responde** (diccionario `PREGUNTA` en `app.py`).
 - **Estado vacío**: si los filtros no dejan solicitudes, la app lo declara y se detiene con `st.stop()`.

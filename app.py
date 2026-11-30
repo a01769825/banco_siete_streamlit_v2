@@ -101,8 +101,8 @@ DIMS = {
     "Monto": ("Monto solicitado", ORD_MONTO),
 }
 
-# Identidad visual: los colores viven en paleta.py (el CI verifica su contraste, ver scripts/verificar_contraste.py)
-from paleta import (AZUL, AZUL_CLARO, FONDO, ROJO, AMBAR, VERDE, GRIS, GRIS_TEXTO, COLOR_NIVEL,  # noqa: E402
+# Identidad visual: los colores viven en estilos.py (el CI verifica su contraste, ver scripts/verificar_contraste.py)
+from estilos import (AZUL, AZUL_CLARO, FONDO, ROJO, AMBAR, VERDE, GRIS, GRIS_TEXTO, COLOR_NIVEL,  # noqa: E402
                     FONDO_NIVEL, ICONO, SIMBOLO_PLOTLY)
 CELESTE, NARANJA_MARCA = "#5aa9f0", "#f2b36b"   # decorativos: no llevan información ni texto
 ESTADO = {"Alta": "Prioritario", "Media": "Vigilar", "Sin alerta": "Normal", "Muestra baja": "Pocos datos"}
