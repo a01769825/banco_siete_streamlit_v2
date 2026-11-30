@@ -29,7 +29,7 @@ Documento completo con las seis secciones: [docs/entregable-3.md](docs/entregabl
 Documento principal: [docs/entregable-4.md](docs/entregable-4.md) (métricas de producto y de pipeline, design thinking, análisis de prompts y guía para calificar los cuatro entregables).
 
 - **Documentación viva:** https://a01769825.github.io/banco_siete_streamlit_v2/ — se genera del repositorio (`scripts/generar_docs.py`) y la publica el workflow `docs.yml` en cada push a `main`.
-- **Prueba del pipeline (corrida roja):** [PENDIENTE: se rompió a propósito el tipo de `LOAN` en una rama de prueba y el pipeline lo detectó (corrida roja: ENLACE); al revertir volvió a verde (ENLACE).]
+- **Prueba del pipeline (corrida roja):** el 30/11/2026 se rompió a propósito el tipo de `LOAN` (se escribió «sin dato» en la fila 2 del CSV) en la rama `prueba-tipo-loan` y el pipeline lo detectó: [corrida roja de «Validar datos»](https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/46519863901). Al revertir el cambio volvió a verde: [corrida verde](https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/46524461185). La rama de prueba no se fusionó con `main`.
 - **Evidencia de design thinking:** `docs/design-thinking/` (lienzo y mockup).
 - **Historial:** este repositorio (versión 2) conserva el historial de commits desde el 5 de noviembre. La versión 1 (`banco_siete_streamlit`, exposición del 21 de octubre) está en otro repositorio con un solo commit y se conserva como punto de comparación.
 
