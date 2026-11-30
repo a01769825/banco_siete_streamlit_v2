@@ -41,7 +41,7 @@ Observación honesta: «Validar datos» **nunca** había fallado en 37 corridas,
 **Evidencia (con fecha donde la hay):**
 | Etapa | Artefacto | Fecha |
 |---|---|---|
-| Entender y definir (usuario, decisión, preguntas, matriz de evidencia) | `docs/design-thinking/lienzo-equipo2.pdf`: lienzo de diseño de solución analítica, firmado por los 7 integrantes presentes | [EQUIPO: fecha de la sesión; el documento no la trae] |
+| Entender y definir (usuario, decisión, preguntas, matriz de evidencia) | `docs/design-thinking/lienzo-equipo2.pdf`: lienzo de diseño de solución analítica, firmado por los 7 integrantes presentes | Sin fecha registrada: el lienzo se completó a mano y el documento no la trae |
 | Prototipar | `docs/design-thinking/mockup-banco-siete.pdf`: login y las pantallas de Analista, Gerente y Supervisor | Fecha de actualización mostrada en el mockup: 02/11/2026 |
 | Probar con el profesor | Exposición del 21 de octubre y retroalimentación del 4 de noviembre | Ver la tabla de observaciones del `README.md` |
 | Probar con un usuario externo | `docs/prueba-usuario.md` | 30/11/2026 |
