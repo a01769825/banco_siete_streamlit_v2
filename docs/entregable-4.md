@@ -31,7 +31,7 @@ Salen del historial de GitHub Actions (`actions/runs`, 46 corridas), no se estim
 |---|---|---|---|
 | Frecuencia de despliegue | **29** corridas exitosas del workflow «Validar datos» sobre `main` en 9.9 días (≈ 2.9 por día), pero concentradas en **3 días**: 25 el 15/11, 1 el 17/11 y 3 el 25/11 | Una corrida exitosa en `main` = un cambio que llegó a la URL (Streamlit Cloud redespliega al hacer push a `main`) | Los cambios llegan en ráfagas de trabajo, no de forma continua; con tan pocos días no se puede hablar de un ritmo estable. |
 | Tiempo del commit al despliegue | Mediana **21 s** (mínimo 16 s, máximo 125 s) | Marca de tiempo del commit contra el fin de la corrida | Un cambio queda revisado en menos de medio minuto. **Límite declarado:** no medimos el tiempo de reconstrucción de Streamlit Cloud, porque Actions no lo registra. |
-| Tasa de fallo del cambio | **3 de 46** corridas en rojo (6.5 %); en `main`: **0 de 32**; en «Validar datos»: **0 de 37** | Corridas rojas entre el total | Las tres rojas fueron al montar el workflow de contraste en una rama (no llegaron a `main`). [EQUIPO: actualizar con la corrida roja deliberada del tipo de LOAN, ver README.] |
+| Tasa de fallo del cambio | **3 de 46** corridas en rojo (6.5 %); en `main`: **0 de 32**; en «Validar datos»: **0 de 37** | Corridas rojas entre el total | Las tres rojas fueron al montar el workflow de contraste en una rama (no llegaron a `main`). El 30/11 se añadió una corrida roja deliberada en la rama `prueba-tipo-loan` (ver el README y la última fila de la sección 5); no cuenta contra `main`, y esta tabla se calculó antes de esa prueba. |
 | Tiempo de restauración | **18 min** desde la primera corrida roja (18:43) hasta la primera verde (19:01) del 25/11; **6 min** desde la última roja | De la corrida roja a la verde siguiente del mismo workflow | El fallo de contraste se resolvió en menos de media hora, en una rama. |
 
 Observación honesta: «Validar datos» **nunca** había fallado en 37 corridas, por lo que hasta la prueba deliberada no teníamos evidencia de que detuviera un cambio malo (ver README: corrida roja y verde).
@@ -93,16 +93,16 @@ Etapas del curso *AI-Native SDLC Playbook*: Plan, Design, Build, Test, Deploy, M
 
 ## 5. Guía para calificar los cuatro entregables
 
-Corrida verde del 30 de noviembre: la de la línea 2 de este archivo. La URL del tablero es la primera línea del `README.md`. Las filas marcadas [PENDIENTE] las cierra el equipo antes del cierre.
+Corrida verde del 30 de noviembre: la de la línea 2 de este archivo. La URL del tablero es la primera línea del `README.md`. Las filas que dependen de un enlace las completa el equipo antes del cierre.
 
 ### Entregable 1
 | Criterio | Dónde está la evidencia |
 |---|---|
 | La URL abre en ventana privada y muestra el dataset | `README.md` línea 1; al abrir se ven las 5,960 solicitudes. |
 | Observaciones del 21 de octubre cerradas, con qué cambió y dónde quedó | `README.md`, tablas «Observaciones de la exposición…» y «Observaciones adicionales…» |
-| El prompt: qué debe mostrar, diseño de la salida, prompt literal, qué cambiamos | `contrato-prompt.md` [PENDIENTE: completar el primer mensaje y los campos [EQUIPO]] |
+| El prompt: qué debe mostrar, diseño de la salida, prompt literal, qué cambiamos | `contrato-prompt.md` (el primer mensaje está marcado como reconstrucción: el original, en francés, no se conserva) |
 | Objetivo de negocio con línea base, meta y decisión | `negocio.md` y `README.md` («Objetivo de negocio») |
-| Registro de prompts completo, con la etapa | `prompts/B1.md` [PENDIENTE: completar los campos [EQUIPO] y [PEGAR]], `prompts/B2.md`, `prompts/B3.md`, `prompts/B4.md` |
+| Registro de prompts completo, con la etapa | `prompts/B1.md` (un mensaje marcado como reconstrucción), `prompts/B2.md`, `prompts/B3.md`, `prompts/B4.md` |
 
 ### Entregable 2
 | Criterio | Dónde está la evidencia |
@@ -111,7 +111,7 @@ Corrida verde del 30 de noviembre: la de la línea 2 de este archivo. La URL del
 | Resumen de la investigación con tres preguntas contestadas | `investigacion/00-sdlc-genai.md` §1–3 |
 | La revisión de tipos pasa | `validar_datos.py`, `validacion.py`; corrida verde de «Validar datos» en la línea 2 |
 | Contrato de datos completo | `contrato-datos.md` (columnas, tipos, unidades, origen y significado del vacío) |
-| El pipeline detiene el cambio que rompe el dato | `README.md`: enlace a la corrida roja deliberada (tipo de LOAN) y a la verde posterior [PENDIENTE: hacer la prueba y pegar los enlaces] |
+| El pipeline detiene el cambio que rompe el dato | `README.md`: [corrida roja deliberada (tipo de LOAN)](https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/46519863901) y [corrida verde posterior](https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/46524461185), ambas en la rama `prueba-tipo-loan` el 30/11/2026 |
 | Tabla declarada: procedencia, `column_order`, `hide_index` | `app.py` (tablas del tablero; commit `f00371e`) |
 | Individual: compromiso de la semana | `ideas/A0….md` y los commits de cada integrante |
 | Individual: idea para el tablero con su usuario y decisión | `ideas/A0….md` (un archivo por integrante) |
