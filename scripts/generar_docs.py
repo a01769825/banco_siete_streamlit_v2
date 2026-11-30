@@ -5,6 +5,7 @@ Incluye: README, contratos, fichas, investigaciones, registros de prompts y la r
 que sale de los docstrings de app.py, estilos.py y scripts/ (módulo `ast`).
 """
 import ast
+import re
 import shutil
 from pathlib import Path
 
@@ -48,7 +49,11 @@ def main():
     for origen, destino, titulo in PAGINAS:
         ruta = RAIZ / origen
         if ruta.exists():
-            shutil.copy(ruta, SALIDA / destino)
+            texto = ruta.read_text(encoding="utf-8")
+            # Los enlaces del repositorio (docs/x.md, investigacion/x.md) apuntan a otra ruta dentro del sitio.
+            texto = re.sub(r"\]\(docs/([^)#]+)", r"](\1", texto)
+            texto = re.sub(r"\]\((investigacion|prompts)/([^)#]+)", r"](\1-\2", texto)
+            (SALIDA / destino).write_text(texto, encoding="utf-8")
             nav.append((titulo, destino))
     for carpeta, titulo in (("investigacion", "Investigación"), ("prompts", "Registro de prompts")):
         for f in sorted((RAIZ / carpeta).glob("*.md")):
