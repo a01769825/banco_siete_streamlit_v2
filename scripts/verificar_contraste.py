@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import paleta  # noqa: E402
+import estilos as paleta  # noqa: E402
 
 UMBRAL = {"texto": 4.5, "grande": 3.0, "grafico": 3.0}
 
