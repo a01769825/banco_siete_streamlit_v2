@@ -18,3 +18,5 @@ jobs:
         run: |
           pip install -r requirements.txt pytest
           python -m pytest -q tests
+      - name: Campos pendientes del equipo (solo informa)
+        run: python scripts/pendientes.py
