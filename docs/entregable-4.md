@@ -1,5 +1,5 @@
 https://a01769825.github.io/banco_siete_streamlit_v2/
-[PEGAR AQUÍ el enlace a la corrida VERDE del cierre (Actions › el último run de «Contraste de la paleta» en main, el lunes 30 de noviembre)]
+https://github.com/a01769825/banco_siete_streamlit_v2/actions/runs/46582720383
 
 # Entregable 4 · Banco Siete: sostener lo que existe y medirlo
 
@@ -25,7 +25,7 @@ Línea base y meta: `negocio.md` (tasa de incumplimiento de la cartera 19.95 %; 
 
 ## 2. Las cuatro métricas del pipeline
 
-Salen del historial de GitHub Actions (`actions/runs`, 46 corridas), no se estiman. **Ventana: del 15/11/2026 20:52 al 25/11/2026 19:20 (hora de CDMX), 9.9 días.** [EQUIPO: el lunes 30, volver a exportar el historial (`https://api.github.com/repos/a01769825/banco_siete_streamlit_v2/actions/runs?per_page=100`) y actualizar esta tabla; la ventana habrá crecido.]
+Salen del historial de GitHub Actions (`actions/runs`, 46 corridas), no se estiman. **Ventana: del 15/11/2026 20:52 al 25/11/2026 19:20 (hora de CDMX), 9.9 días.** La ventana termina el 25/11/2026; las corridas posteriores (30/11, incluida la prueba deliberada) se listan en el README.
 
 | Métrica | Valor | Cómo se calculó | Qué implica |
 |---|---|---|---|
